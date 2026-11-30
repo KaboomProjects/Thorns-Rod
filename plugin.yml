@@ -1,0 +1,16 @@
+name: ThornsRod
+version: ${project.version}
+main: de.thornsrod.ThornsRodPlugin
+api-version: "1.21"
+description: Gibt eine Thornsrod, die anvisierten Spielern Thorns-Schaden zufuegt.
+commands:
+  thornsrod:
+    description: Gibt dir die Thornsrod
+    usage: /thornsrod
+permissions:
+  thornsrod.give:
+    description: /thornsrod benutzen
+    default: op
+  thornsrod.use:
+    description: Die Thornsrod benutzen
+    default: op

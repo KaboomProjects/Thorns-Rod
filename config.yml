@@ -1,0 +1,6 @@
+# Schaden in Herzen-Punkten (2.0 = 1 Herz)
+damage: 4.0
+# Reichweite in Bloecken
+range: 30.0
+# Cooldown in Ticks (20 = 1 Sekunde)
+cooldown-ticks: 20
